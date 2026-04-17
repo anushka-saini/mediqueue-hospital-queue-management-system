@@ -1,0 +1,47 @@
+html,
+body,
+#root {
+  height: 100%;
+}
+
+:root {
+  --primary: #1f4d3f;
+  --primary-light: #2e6b57;
+  --bg: #e8f0ee;
+  /* same as your old background */
+  --card: rgba(255, 255, 255, 0.6);
+  --border: rgba(0, 0, 0, 0.05);
+  --text: #1c1c1c;
+  --subtext: #6b7280;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: var(--bg);
+}
+
+/* GLASS EFFECT */
+.glass {
+  background: var(--card);
+  backdrop-filter: blur(14px);
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* PRIMARY BUTTON */
+.btn-primary {
+  background: linear-gradient(135deg, #1f4d3f, #2e6b57);
+  color: white;
+  padding: 14px 24px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(46, 107, 87, 0.3);
+}

@@ -1,0 +1,164 @@
+/* ===== GLOBAL ===== */
+.profile-page {
+    padding: 50px;
+    background: #eef2f1;
+    min-height: 100vh;
+    font-family: "Poppins", sans-serif;
+}
+
+/* ===== HEADER ===== */
+.profile-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.profile-header h1 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #1f4d44;
+    margin-bottom: 10px;
+}
+
+.profile-header p {
+    font-size: 18px;
+    color: #5f6f6c;
+}
+
+/* TOGGLE */
+.profile-toggle {
+    margin-top: 25px;
+}
+
+.profile-toggle button {
+    padding: 12px 30px;
+    border-radius: 30px;
+    border: none;
+    margin: 0 10px;
+    cursor: pointer;
+    background: #e4ecea;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.profile-toggle .active {
+    background: #1f4d44;
+    color: white;
+}
+
+/* ===== CARD ===== */
+.profile-card {
+    background: white;
+    border-radius: 30px;
+    padding: 40px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== SECTION ===== */
+.form-section h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #1f4d44;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* ===== INPUTS ===== */
+.form-section input,
+.form-section textarea {
+    width: 100%;
+    padding: 16px;
+    border-radius: 15px;
+    border: 1px solid #e0e0e0;
+    margin-bottom: 15px;
+    font-size: 15px;
+
+    transition: 0.3s;
+}
+
+.form-section input:focus,
+.form-section textarea:focus {
+    border-color: #1f4d44;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(31, 77, 68, 0.1);
+}
+
+/* ROW */
+.row {
+    display: flex;
+    gap: 15px;
+}
+
+/* TEXTAREA */
+textarea {
+    height: 120px;
+    resize: none;
+}
+
+/* ===== BUTTON ===== */
+.submit-btn {
+    margin-top: 15px;
+    width: 100%;
+    padding: 16px;
+    border-radius: 30px;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+
+    background: linear-gradient(135deg, #1f4d44, #2f6b5f);
+    color: white;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== ANIMATIONS ===== */
+.fade-in {
+    animation: fadeIn 1s ease forwards;
+}
+
+.slide-up {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: slideUp 0.8s ease forwards;
+}
+
+.slide-down {
+    opacity: 0;
+    transform: translateY(-40px);
+    animation: slideDown 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideDown {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,232 @@
+/* ===== PAGE ===== */
+.queue-page {
+    padding: 40px;
+    background: #eef2f1;
+    min-height: 100vh;
+}
+
+/* ===== HEADER ===== */
+.queue-header h1 {
+    font-size: 40px;
+}
+
+.queue-header p {
+    color: gray;
+    margin-bottom: 30px;
+}
+
+/* ===== LAYOUT ===== */
+.queue-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+
+    align-items: start;
+    /* 🔥 FIXES OVERLAP */
+}
+
+/* ===== LEFT CARD ===== */
+.queue-card {
+    background: white;
+    border-radius: 25px;
+    padding: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.05);
+
+    height: fit-content;
+    /* 🔥 IMPORTANT */
+}
+
+/* ===== TABLE ===== */
+.queue-table {
+    display: flex;
+    flex-direction: column;
+}
+
+.queue-row {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1.5fr 1fr 1.5fr;
+    padding: 16px;
+    align-items: center;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
+
+.queue-row.header {
+    font-size: 12px;
+    color: gray;
+}
+
+/* ROW STYLE */
+.queue-row:not(.header) {
+    background: #f6f8f7;
+    transition: 0.3s;
+}
+
+.queue-row:not(.header):hover {
+    transform: translateX(5px);
+    background: #edf3f1;
+}
+
+/* TOKEN */
+.token {
+    font-weight: 700;
+    color: #1f4d44;
+}
+
+/* STATUS */
+.status {
+    padding: 6px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+.serving {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.waiting {
+    background: #e5e7eb;
+}
+
+/* SEVERITY */
+.severity {
+    padding: 6px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+.critical {
+    background: #fde2e2;
+    color: #b91c1c;
+}
+
+.moderate {
+    background: #fff4db;
+    color: #b45309;
+}
+
+.normal {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+/* ===== RIGHT SIDE ===== */
+.queue-side {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+
+    align-self: start;
+    /* 🔥 FIX */
+}
+
+/* ===== TOKEN CARD ===== */
+.token-card {
+    background: white;
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+
+    width: 100%;
+    margin: 0;
+
+    height: fit-content;
+    transition: 0.3s;
+}
+
+.token-card:hover {
+    transform: translateY(-5px);
+}
+
+.token-card h2 {
+    font-size: 36px;
+    color: #1f4d44;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 15px;
+}
+
+/* ===== INSIGHT CARD ===== */
+.insight-card {
+    background: white;
+    padding: 25px;
+    border-radius: 25px;
+
+    width: 100%;
+    margin: 0;
+
+    height: fit-content;
+    transition: 0.3s;
+}
+
+.insight-card:hover {
+    transform: translateY(-5px);
+}
+
+.eff {
+    color: gray;
+}
+
+/* BARS */
+.bar {
+    height: 6px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.red {
+    background: #ef4444;
+    width: 60%;
+}
+
+.yellow {
+    background: #f59e0b;
+    width: 40%;
+}
+
+.green {
+    background: #10b981;
+    width: 80%;
+}
+
+/* ===== ANIMATIONS ===== */
+.fade-in {
+    animation: fadeIn 0.8s ease forwards;
+}
+
+.slide-up {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: slideUp 0.8s ease forwards;
+}
+
+.delay-1 {
+    animation-delay: 0.2s;
+}
+
+.delay-2 {
+    animation-delay: 0.4s;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

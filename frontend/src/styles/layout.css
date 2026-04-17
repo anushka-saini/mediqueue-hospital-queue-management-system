@@ -1,0 +1,15 @@
+.layout {
+    display: flex;
+}
+
+/* RIGHT SIDE FULL BACKGROUND */
+.main-content {
+    /* margin-left: 250px; */
+    /* sidebar width */
+    width: 100%;
+    min-height: 100vh;
+    margin-top: 0px;
+    background: #eef2f1;
+    /* light green bg */
+    padding: 30px;
+}

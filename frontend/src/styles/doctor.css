@@ -1,0 +1,188 @@
+.doctor-page {
+    padding: 50px;
+    background: #eef2f1;
+    min-height: 100vh;
+}
+
+/* HEADER */
+.doctor-header h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.doctor-header p {
+    font-size: 18px;
+    color: #6b7280;
+}
+
+/* GRID */
+.doctor-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+
+/* CARD */
+.doctor-card {
+    background: white;
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.06);
+
+    transition: all 0.3s ease;
+
+    position: relative;
+    overflow: hidden;
+}
+
+/* HOVER EFFECT */
+.doctor-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.12);
+}
+
+/* SHINE EFFECT */
+.doctor-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    opacity: 0;
+    transition: 0.5s;
+}
+
+.doctor-card:hover::before {
+    opacity: 1;
+}
+
+/* TOP */
+.doctor-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dept {
+    color: gray;
+    margin-bottom: 20px;
+}
+
+/* STATUS */
+.status {
+    padding: 6px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+.busy {
+    background: #fce8d5;
+    color: #d97706;
+}
+
+.available {
+    background: #d1fae5;
+    color: #059669;
+}
+
+/* PATIENT BOX */
+.patient-box {
+    background: #f3f6f5;
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.patient-box h2 {
+    font-size: 36px;
+    color: #1f4d44;
+}
+
+.patient-box p {
+    margin: 10px 0;
+}
+
+.patient-box.empty {
+    color: gray;
+}
+
+/* CRITICAL TAG */
+.critical {
+    background: #fce4e4;
+    color: red;
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+}
+
+/* BUTTONS */
+.primary-btn {
+    width: 100%;
+    padding: 16px;
+    border-radius: 30px;
+    border: none;
+    background: #1f4d44;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: #2f6b5f;
+}
+
+.secondary-btn {
+    width: 100%;
+    padding: 16px;
+    border-radius: 30px;
+    border: none;
+    background: #27ae60;
+    color: white;
+    cursor: pointer;
+}
+
+/* ================= */
+/* ANIMATIONS */
+/* ================= */
+
+.fade-in {
+    animation: fadeIn 0.8s ease forwards;
+}
+
+.slide-up {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: slideUp 0.8s ease forwards;
+}
+
+.delay-1 {
+    animation-delay: 0.2s;
+}
+
+.delay-2 {
+    animation-delay: 0.4s;
+}
+
+.delay-3 {
+    animation-delay: 0.6s;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
